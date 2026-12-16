@@ -1,0 +1,166 @@
+{
+  "repo": "global-ai-data-science-jobs-2020-2026",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "skills_demand.parquet",
+      "rows": 224605,
+      "bytes": 692365,
+      "columns": [
+        {
+          "column": "job_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "skill",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "skill_category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "skill_level",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "ai_jobs.parquet",
+      "rows": 50000,
+      "bytes": 892697,
+      "columns": [
+        {
+          "column": "job_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "job_title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "company_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "industry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "city",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "remote_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "experience_level",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "min_experience_years",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "salary_min_usd",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "salary_max_usd",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "employment_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "posted_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "company_size",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "country_ai_trends.parquet",
+      "rows": 42,
+      "bytes": 1834,
+      "columns": [
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "total_ai_jobs",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "avg_salary_usd",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "remote_percentage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "top_skill",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "data_dictionary.parquet",
+      "rows": 13,
+      "bytes": 1066,
+      "columns": [
+        {
+          "column": "file",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "description",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "job_title_mapping.parquet",
+      "rows": 6,
+      "bytes": 874,
+      "columns": [
+        {
+          "column": "job_title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "standardized_title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "role_category",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
